@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "while_5_n_inteiro_n_soma/1.0.0": {
+        "runtime": {
+          "while_5_n_inteiro_n_soma.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "while_5_n_inteiro_n_soma/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

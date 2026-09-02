@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\bin\Debug\net8.0\while_5_n_inteiro_n_soma.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\bin\Debug\net8.0\while_5_n_inteiro_n_soma.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\bin\Debug\net8.0\while_5_n_inteiro_n_soma.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\bin\Debug\net8.0\while_5_n_inteiro_n_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\bin\Debug\net8.0\while_5_n_inteiro_n_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\refint\while_5_n_inteiro_n_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\while_5_n_inteiro_n_soma.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_n_inteiro_n_soma\while_5_n_inteiro_n_soma\obj\Debug\net8.0\ref\while_5_n_inteiro_n_soma.dll

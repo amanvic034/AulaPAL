@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "while_4_ano_nascimento_de_5_pessoas/1.0.0": {
+        "runtime": {
+          "while_4_ano_nascimento_de_5_pessoas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "while_4_ano_nascimento_de_5_pessoas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

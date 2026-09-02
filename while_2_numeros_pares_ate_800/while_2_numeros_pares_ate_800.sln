@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37516.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "while_2_numeros_pares_ate_800", "while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800.csproj", "{F0930974-C536-4FC6-AB17-E0CCC8E59BCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F0930974-C536-4FC6-AB17-E0CCC8E59BCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0930974-C536-4FC6-AB17-E0CCC8E59BCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0930974-C536-4FC6-AB17-E0CCC8E59BCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0930974-C536-4FC6-AB17-E0CCC8E59BCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95295340-BECB-4EE7-A689-02EA5E6385AD}
+	EndGlobalSection
+EndGlobal

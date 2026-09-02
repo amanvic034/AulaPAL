@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\bin\Debug\net8.0\M_F_altura_mulheres.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\bin\Debug\net8.0\M_F_altura_mulheres.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\bin\Debug\net8.0\M_F_altura_mulheres.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\bin\Debug\net8.0\M_F_altura_mulheres.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\bin\Debug\net8.0\M_F_altura_mulheres.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\refint\M_F_altura_mulheres.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\M_F_altura_mulheres.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\M_F_altura_mulheres\M_F_altura_mulheres\obj\Debug\net8.0\ref\M_F_altura_mulheres.dll

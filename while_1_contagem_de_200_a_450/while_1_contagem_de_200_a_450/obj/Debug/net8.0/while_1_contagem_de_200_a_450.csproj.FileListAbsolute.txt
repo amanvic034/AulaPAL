@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\bin\Debug\net8.0\while_1_contagem_de_200_a_450.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\bin\Debug\net8.0\while_1_contagem_de_200_a_450.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\bin\Debug\net8.0\while_1_contagem_de_200_a_450.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\bin\Debug\net8.0\while_1_contagem_de_200_a_450.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\bin\Debug\net8.0\while_1_contagem_de_200_a_450.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\refint\while_1_contagem_de_200_a_450.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\while_1_contagem_de_200_a_450.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_contagem_de_200_a_450\while_1_contagem_de_200_a_450\obj\Debug\net8.0\ref\while_1_contagem_de_200_a_450.dll

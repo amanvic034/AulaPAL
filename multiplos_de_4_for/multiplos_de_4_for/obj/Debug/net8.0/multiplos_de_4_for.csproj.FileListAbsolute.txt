@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\bin\Debug\net8.0\multiplos_de_4_for.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\bin\Debug\net8.0\multiplos_de_4_for.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\bin\Debug\net8.0\multiplos_de_4_for.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\bin\Debug\net8.0\multiplos_de_4_for.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\bin\Debug\net8.0\multiplos_de_4_for.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\refint\multiplos_de_4_for.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\multiplos_de_4_for.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\multiplos_de_4_for\multiplos_de_4_for\obj\Debug\net8.0\ref\multiplos_de_4_for.dll

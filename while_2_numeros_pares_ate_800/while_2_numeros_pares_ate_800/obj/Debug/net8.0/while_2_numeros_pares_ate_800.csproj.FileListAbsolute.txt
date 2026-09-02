@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\bin\Debug\net8.0\while_2_numeros_pares_ate_800.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\bin\Debug\net8.0\while_2_numeros_pares_ate_800.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\bin\Debug\net8.0\while_2_numeros_pares_ate_800.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\bin\Debug\net8.0\while_2_numeros_pares_ate_800.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\bin\Debug\net8.0\while_2_numeros_pares_ate_800.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\refint\while_2_numeros_pares_ate_800.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\while_2_numeros_pares_ate_800.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_2_numeros_pares_ate_800\while_2_numeros_pares_ate_800\obj\Debug\net8.0\ref\while_2_numeros_pares_ate_800.dll
