@@ -1,6 +1,6 @@
-﻿int cont = 1;
+﻿int cont = 0;
 
-while (cont <= 90);
+while (cont <= 90)
 {
     Console.WriteLine(cont++);
 }

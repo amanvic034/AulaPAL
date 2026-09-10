@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\bin\Debug\net8.0\while_5_ano_nascimento_4_pessoas.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\bin\Debug\net8.0\while_5_ano_nascimento_4_pessoas.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\bin\Debug\net8.0\while_5_ano_nascimento_4_pessoas.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\bin\Debug\net8.0\while_5_ano_nascimento_4_pessoas.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\bin\Debug\net8.0\while_5_ano_nascimento_4_pessoas.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\refint\while_5_ano_nascimento_4_pessoas.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\while_5_ano_nascimento_4_pessoas.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_5_ano_nascimento_4_pessoas\while_5_ano_nascimento_4_pessoas\obj\Debug\net8.0\ref\while_5_ano_nascimento_4_pessoas.dll

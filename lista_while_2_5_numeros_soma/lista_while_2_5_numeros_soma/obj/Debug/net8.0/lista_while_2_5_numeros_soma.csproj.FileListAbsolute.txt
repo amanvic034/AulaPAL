@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\bin\Debug\net8.0\lista_while_2_5_numeros_soma.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\bin\Debug\net8.0\lista_while_2_5_numeros_soma.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\bin\Debug\net8.0\lista_while_2_5_numeros_soma.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\bin\Debug\net8.0\lista_while_2_5_numeros_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\bin\Debug\net8.0\lista_while_2_5_numeros_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\refint\lista_while_2_5_numeros_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\lista_while_2_5_numeros_soma.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\lista_while_2_5_numeros_soma\lista_while_2_5_numeros_soma\obj\Debug\net8.0\ref\lista_while_2_5_numeros_soma.dll

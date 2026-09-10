@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("lista_while_1_menor_90")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f58c2b2c508c7a9842a74a332531bf709bd9bc8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d95c0580b26c20749c3be86ba51880d5ee7b527c")]
 [assembly: System.Reflection.AssemblyProductAttribute("lista_while_1_menor_90")]
 [assembly: System.Reflection.AssemblyTitleAttribute("lista_while_1_menor_90")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

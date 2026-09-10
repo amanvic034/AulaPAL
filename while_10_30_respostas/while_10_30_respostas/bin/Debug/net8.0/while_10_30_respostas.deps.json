@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "while_10_30_respostas/1.0.0": {
+        "runtime": {
+          "while_10_30_respostas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "while_10_30_respostas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
