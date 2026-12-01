@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\bin\Debug\net8.0\vetor_4_25_numeros_pares.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\bin\Debug\net8.0\vetor_4_25_numeros_pares.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\bin\Debug\net8.0\vetor_4_25_numeros_pares.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\bin\Debug\net8.0\vetor_4_25_numeros_pares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\bin\Debug\net8.0\vetor_4_25_numeros_pares.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\refint\vetor_4_25_numeros_pares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\vetor_4_25_numeros_pares.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_4_25_numeros_pares\vetor_4_25_numeros_pares\obj\Debug\net8.0\ref\vetor_4_25_numeros_pares.dll

@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\bin\Debug\net9.0\14_idades_idades_impares.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\bin\Debug\net9.0\14_idades_idades_impares.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\bin\Debug\net9.0\14_idades_idades_impares.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\bin\Debug\net9.0\14_idades_idades_impares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\bin\Debug\net9.0\14_idades_idades_impares.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\refint\14_idades_idades_impares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\14_idades_idades_impares.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\14_idades_idades_impares\14_idades_idades_impares\obj\Debug\net9.0\ref\14_idades_idades_impares.dll

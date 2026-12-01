@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\bin\Debug\net8.0\exercicio_2_vetor_15_cores.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\bin\Debug\net8.0\exercicio_2_vetor_15_cores.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\bin\Debug\net8.0\exercicio_2_vetor_15_cores.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\bin\Debug\net8.0\exercicio_2_vetor_15_cores.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\bin\Debug\net8.0\exercicio_2_vetor_15_cores.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\refint\exercicio_2_vetor_15_cores.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\exercicio_2_vetor_15_cores.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_2_vetor_15_cores\exercicio_2_vetor_15_cores\obj\Debug\net8.0\ref\exercicio_2_vetor_15_cores.dll

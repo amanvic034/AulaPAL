@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\bin\Debug\net8.0\while_1_700_impares.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\bin\Debug\net8.0\while_1_700_impares.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\bin\Debug\net8.0\while_1_700_impares.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\bin\Debug\net8.0\while_1_700_impares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\bin\Debug\net8.0\while_1_700_impares.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\refint\while_1_700_impares.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\while_1_700_impares.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\while_1_700_impares\while_1_700_impares\obj\Debug\net8.0\ref\while_1_700_impares.dll

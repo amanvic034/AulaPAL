@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\14_idades_idades_impares\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B48A275E-CD76-4526-B056-97616B03B92B}|14_idades_idades_impares\\14_idades_idades_impares.csproj|c:\\users\\amanda.silva\\desktop\\luizinho\\14_idades_idades_impares\\14_idades_idades_impares\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B48A275E-CD76-4526-B056-97616B03B92B}|14_idades_idades_impares\\14_idades_idades_impares.csproj|solutionrelative:14_idades_idades_impares\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\14_idades_idades_impares\\14_idades_idades_impares\\Program.cs",
+              "RelativeDocumentMoniker": "14_idades_idades_impares\\Program.cs",
+              "ToolTip": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\14_idades_idades_impares\\14_idades_idades_impares\\Program.cs",
+              "RelativeToolTip": "14_idades_idades_impares\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T14:11:34.394Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

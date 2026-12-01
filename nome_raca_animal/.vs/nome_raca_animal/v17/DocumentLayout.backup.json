@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\nome_raca_animal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F525014-48EA-4230-B7E7-74FEA7A42FB2}|nome_raca_animal\\nome_raca_animal.csproj|c:\\users\\amanda.silva\\desktop\\luizinho\\nome_raca_animal\\nome_raca_animal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F525014-48EA-4230-B7E7-74FEA7A42FB2}|nome_raca_animal\\nome_raca_animal.csproj|solutionrelative:nome_raca_animal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\nome_raca_animal\\nome_raca_animal\\Program.cs",
+              "RelativeDocumentMoniker": "nome_raca_animal\\Program.cs",
+              "ToolTip": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\nome_raca_animal\\nome_raca_animal\\Program.cs*",
+              "RelativeToolTip": "nome_raca_animal\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T12:57:07.561Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

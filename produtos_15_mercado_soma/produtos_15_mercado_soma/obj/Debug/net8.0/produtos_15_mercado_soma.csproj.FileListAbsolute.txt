@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\bin\Debug\net8.0\produtos_15_mercado_soma.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\bin\Debug\net8.0\produtos_15_mercado_soma.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\bin\Debug\net8.0\produtos_15_mercado_soma.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\bin\Debug\net8.0\produtos_15_mercado_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\bin\Debug\net8.0\produtos_15_mercado_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\refint\produtos_15_mercado_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\produtos_15_mercado_soma.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\produtos_15_mercado_soma\produtos_15_mercado_soma\obj\Debug\net8.0\ref\produtos_15_mercado_soma.dll

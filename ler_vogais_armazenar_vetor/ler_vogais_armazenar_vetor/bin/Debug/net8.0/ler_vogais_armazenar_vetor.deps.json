@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ler_vogais_armazenar_vetor/1.0.0": {
+        "runtime": {
+          "ler_vogais_armazenar_vetor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ler_vogais_armazenar_vetor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

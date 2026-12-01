@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\bin\Debug\net8.0\ler_vogais_armazenar_vetor.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\bin\Debug\net8.0\ler_vogais_armazenar_vetor.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\bin\Debug\net8.0\ler_vogais_armazenar_vetor.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\bin\Debug\net8.0\ler_vogais_armazenar_vetor.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\bin\Debug\net8.0\ler_vogais_armazenar_vetor.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\refint\ler_vogais_armazenar_vetor.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ler_vogais_armazenar_vetor.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_vogais_armazenar_vetor\ler_vogais_armazenar_vetor\obj\Debug\net8.0\ref\ler_vogais_armazenar_vetor.dll

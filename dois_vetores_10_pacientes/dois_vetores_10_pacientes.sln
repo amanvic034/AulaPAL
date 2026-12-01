@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37516.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dois_vetores_10_pacientes", "dois_vetores_10_pacientes\dois_vetores_10_pacientes.csproj", "{BCDE7101-8672-4DA9-AB0B-88E2919CAA1B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BCDE7101-8672-4DA9-AB0B-88E2919CAA1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCDE7101-8672-4DA9-AB0B-88E2919CAA1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCDE7101-8672-4DA9-AB0B-88E2919CAA1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCDE7101-8672-4DA9-AB0B-88E2919CAA1B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4241E2A6-D03F-4CB4-8D53-D2ED83CFC65D}
+	EndGlobalSection
+EndGlobal

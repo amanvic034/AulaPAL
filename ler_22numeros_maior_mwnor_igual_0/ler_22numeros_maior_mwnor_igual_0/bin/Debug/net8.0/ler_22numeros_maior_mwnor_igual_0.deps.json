@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ler_22numeros_maior_mwnor_igual_0/1.0.0": {
+        "runtime": {
+          "ler_22numeros_maior_mwnor_igual_0.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ler_22numeros_maior_mwnor_igual_0/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "exercicio_7_1_500_decrescente/1.0.0": {
+        "runtime": {
+          "exercicio_7_1_500_decrescente.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "exercicio_7_1_500_decrescente/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

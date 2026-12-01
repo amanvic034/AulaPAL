@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\bin\Debug\net9.0\15_valores_soma.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\bin\Debug\net9.0\15_valores_soma.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\bin\Debug\net9.0\15_valores_soma.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\bin\Debug\net9.0\15_valores_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\bin\Debug\net9.0\15_valores_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\refint\15_valores_soma.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\15_valores_soma.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\15_valores_soma\15_valores_soma\obj\Debug\net9.0\ref\15_valores_soma.dll

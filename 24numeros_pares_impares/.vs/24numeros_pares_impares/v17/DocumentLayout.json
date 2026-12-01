@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\24numeros_pares_impares\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8433C33-4ABE-4C60-A65D-49B7A620BEE3}|24numeros_pares_impares\\24numeros_pares_impares.csproj|c:\\users\\amanda.silva\\desktop\\luizinho\\24numeros_pares_impares\\24numeros_pares_impares\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8433C33-4ABE-4C60-A65D-49B7A620BEE3}|24numeros_pares_impares\\24numeros_pares_impares.csproj|solutionrelative:24numeros_pares_impares\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\24numeros_pares_impares\\24numeros_pares_impares\\Program.cs",
+              "RelativeDocumentMoniker": "24numeros_pares_impares\\Program.cs",
+              "ToolTip": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\24numeros_pares_impares\\24numeros_pares_impares\\Program.cs",
+              "RelativeToolTip": "24numeros_pares_impares\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T14:47:58.263Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

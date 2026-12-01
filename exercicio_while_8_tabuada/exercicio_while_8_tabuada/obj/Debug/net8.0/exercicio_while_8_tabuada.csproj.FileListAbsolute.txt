@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\bin\Debug\net8.0\exercicio_while_8_tabuada.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\bin\Debug\net8.0\exercicio_while_8_tabuada.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\bin\Debug\net8.0\exercicio_while_8_tabuada.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\bin\Debug\net8.0\exercicio_while_8_tabuada.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\bin\Debug\net8.0\exercicio_while_8_tabuada.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\refint\exercicio_while_8_tabuada.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\exercicio_while_8_tabuada.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_while_8_tabuada\exercicio_while_8_tabuada\obj\Debug\net8.0\ref\exercicio_while_8_tabuada.dll

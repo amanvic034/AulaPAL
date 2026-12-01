@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\vetor_10_2vetores_peso-5_pacientes_85kg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6CC424-2476-44B0-A440-CA8CDBF08D67}|vetor_10_2vetores_peso-5_pacientes_85kg\\vetor_10_2vetores_peso-5_pacientes_85kg.csproj|c:\\users\\amanda.silva\\desktop\\luizinho\\vetor_10_2vetores_peso-5_pacientes_85kg\\vetor_10_2vetores_peso-5_pacientes_85kg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC6CC424-2476-44B0-A440-CA8CDBF08D67}|vetor_10_2vetores_peso-5_pacientes_85kg\\vetor_10_2vetores_peso-5_pacientes_85kg.csproj|solutionrelative:vetor_10_2vetores_peso-5_pacientes_85kg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\vetor_10_2vetores_peso-5_pacientes_85kg\\vetor_10_2vetores_peso-5_pacientes_85kg\\Program.cs",
+              "RelativeDocumentMoniker": "vetor_10_2vetores_peso-5_pacientes_85kg\\Program.cs",
+              "ToolTip": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\vetor_10_2vetores_peso-5_pacientes_85kg\\vetor_10_2vetores_peso-5_pacientes_85kg\\Program.cs",
+              "RelativeToolTip": "vetor_10_2vetores_peso-5_pacientes_85kg\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T13:37:14.241Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

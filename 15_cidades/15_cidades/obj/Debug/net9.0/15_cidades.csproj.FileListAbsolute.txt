@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\bin\Debug\net9.0\15_cidades.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\bin\Debug\net9.0\15_cidades.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\bin\Debug\net9.0\15_cidades.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\bin\Debug\net9.0\15_cidades.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\bin\Debug\net9.0\15_cidades.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\refint\15_cidades.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\15_cidades.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\15_cidades\15_cidades\obj\Debug\net9.0\ref\15_cidades.dll

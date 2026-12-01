@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\bin\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\bin\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\bin\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\bin\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\bin\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\refint\peso_altuira_6_pessoas_vetor1_aula27.1.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\peso_altuira_6_pessoas_vetor1_aula27.1.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\peso_altuira_6_pessoas_vetor1_aula27.1\peso_altuira_6_pessoas_vetor1_aula27.1\obj\Debug\net8.0\ref\peso_altuira_6_pessoas_vetor1_aula27.1.dll

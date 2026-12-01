@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\bin\Debug\net8.0\exercicio_vetor_9+12_esportes.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\bin\Debug\net8.0\exercicio_vetor_9+12_esportes.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\bin\Debug\net8.0\exercicio_vetor_9+12_esportes.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\bin\Debug\net8.0\exercicio_vetor_9+12_esportes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\bin\Debug\net8.0\exercicio_vetor_9+12_esportes.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\refint\exercicio_vetor_9+12_esportes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\exercicio_vetor_9+12_esportes.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_vetor_9+12_esportes\exercicio_vetor_9+12_esportes\obj\Debug\net8.0\ref\exercicio_vetor_9+12_esportes.dll

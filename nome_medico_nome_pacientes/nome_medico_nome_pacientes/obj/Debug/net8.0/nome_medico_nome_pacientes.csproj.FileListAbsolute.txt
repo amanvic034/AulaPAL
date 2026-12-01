@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\bin\Debug\net8.0\nome_medico_nome_pacientes.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\bin\Debug\net8.0\nome_medico_nome_pacientes.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\bin\Debug\net8.0\nome_medico_nome_pacientes.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\bin\Debug\net8.0\nome_medico_nome_pacientes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\bin\Debug\net8.0\nome_medico_nome_pacientes.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\refint\nome_medico_nome_pacientes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\nome_medico_nome_pacientes.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_medico_nome_pacientes\nome_medico_nome_pacientes\obj\Debug\net8.0\ref\nome_medico_nome_pacientes.dll

@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\bin\Debug\net8.0\vogal_consoante_25_letras.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\bin\Debug\net8.0\vogal_consoante_25_letras.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\bin\Debug\net8.0\vogal_consoante_25_letras.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\bin\Debug\net8.0\vogal_consoante_25_letras.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\bin\Debug\net8.0\vogal_consoante_25_letras.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\refint\vogal_consoante_25_letras.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\vogal_consoante_25_letras.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vogal_consoante_25_letras\vogal_consoante_25_letras\obj\Debug\net8.0\ref\vogal_consoante_25_letras.dll

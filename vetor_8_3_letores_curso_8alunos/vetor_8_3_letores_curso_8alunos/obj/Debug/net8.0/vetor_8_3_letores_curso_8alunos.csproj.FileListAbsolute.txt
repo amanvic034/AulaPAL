@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\bin\Debug\net8.0\vetor_8_3_letores_curso_8alunos.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\bin\Debug\net8.0\vetor_8_3_letores_curso_8alunos.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\bin\Debug\net8.0\vetor_8_3_letores_curso_8alunos.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\bin\Debug\net8.0\vetor_8_3_letores_curso_8alunos.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\bin\Debug\net8.0\vetor_8_3_letores_curso_8alunos.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\refint\vetor_8_3_letores_curso_8alunos.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\vetor_8_3_letores_curso_8alunos.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_8_3_letores_curso_8alunos\vetor_8_3_letores_curso_8alunos\obj\Debug\net8.0\ref\vetor_8_3_letores_curso_8alunos.dll

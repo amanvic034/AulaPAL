@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\bin\Debug\net8.0\exercicio_7_1_500_decrescente.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\bin\Debug\net8.0\exercicio_7_1_500_decrescente.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\bin\Debug\net8.0\exercicio_7_1_500_decrescente.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\bin\Debug\net8.0\exercicio_7_1_500_decrescente.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\bin\Debug\net8.0\exercicio_7_1_500_decrescente.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\refint\exercicio_7_1_500_decrescente.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\exercicio_7_1_500_decrescente.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exercicio_7_1_500_decrescente\exercicio_7_1_500_decrescente\obj\Debug\net8.0\ref\exercicio_7_1_500_decrescente.dll

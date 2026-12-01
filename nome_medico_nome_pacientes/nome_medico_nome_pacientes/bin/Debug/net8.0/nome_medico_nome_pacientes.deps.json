@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "nome_medico_nome_pacientes/1.0.0": {
+        "runtime": {
+          "nome_medico_nome_pacientes.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "nome_medico_nome_pacientes/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

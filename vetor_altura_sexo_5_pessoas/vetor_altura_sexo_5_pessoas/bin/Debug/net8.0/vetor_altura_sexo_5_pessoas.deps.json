@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "vetor_altura_sexo_5_pessoas/1.0.0": {
+        "runtime": {
+          "vetor_altura_sexo_5_pessoas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "vetor_altura_sexo_5_pessoas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

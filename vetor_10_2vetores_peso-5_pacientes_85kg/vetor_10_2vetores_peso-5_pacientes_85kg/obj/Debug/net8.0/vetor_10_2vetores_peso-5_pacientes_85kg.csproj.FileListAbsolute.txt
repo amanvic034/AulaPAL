@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\bin\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\bin\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\bin\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\bin\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\bin\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\refint\vetor_10_2vetores_peso-5_pacientes_85kg.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\vetor_10_2vetores_peso-5_pacientes_85kg.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\vetor_10_2vetores_peso-5_pacientes_85kg\vetor_10_2vetores_peso-5_pacientes_85kg\obj\Debug\net8.0\ref\vetor_10_2vetores_peso-5_pacientes_85kg.dll

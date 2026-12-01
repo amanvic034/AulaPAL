@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\bin\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\bin\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\bin\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\bin\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\bin\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\refint\ler_22numeros_maior_mwnor_igual_0.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ler_22numeros_maior_mwnor_igual_0.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\ler_22numeros_maior_mwnor_igual_0\ler_22numeros_maior_mwnor_igual_0\obj\Debug\net8.0\ref\ler_22numeros_maior_mwnor_igual_0.dll

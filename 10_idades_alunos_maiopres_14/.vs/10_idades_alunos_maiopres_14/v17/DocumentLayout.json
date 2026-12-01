@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\10_idades_alunos_maiopres_14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D67923BA-0C98-4753-AD75-38E8F15BA697}|10_idades_alunos_maiopres_14\\10_idades_alunos_maiopres_14.csproj|c:\\users\\amanda.silva\\desktop\\luizinho\\10_idades_alunos_maiopres_14\\10_idades_alunos_maiopres_14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D67923BA-0C98-4753-AD75-38E8F15BA697}|10_idades_alunos_maiopres_14\\10_idades_alunos_maiopres_14.csproj|solutionrelative:10_idades_alunos_maiopres_14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\10_idades_alunos_maiopres_14\\10_idades_alunos_maiopres_14\\Program.cs",
+              "RelativeDocumentMoniker": "10_idades_alunos_maiopres_14\\Program.cs",
+              "ToolTip": "C:\\Users\\Amanda.silva\\Desktop\\Luizinho\\10_idades_alunos_maiopres_14\\10_idades_alunos_maiopres_14\\Program.cs",
+              "RelativeToolTip": "10_idades_alunos_maiopres_14\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T14:02:39.752Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

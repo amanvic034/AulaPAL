@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\bin\Debug\net9.0\5_numeros_inteiros_media.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\bin\Debug\net9.0\5_numeros_inteiros_media.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\bin\Debug\net9.0\5_numeros_inteiros_media.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\bin\Debug\net9.0\5_numeros_inteiros_media.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\bin\Debug\net9.0\5_numeros_inteiros_media.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\refint\5_numeros_inteiros_media.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\5_numeros_inteiros_media.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\5_numeros_inteiros_media\5_numeros_inteiros_media\obj\Debug\net9.0\ref\5_numeros_inteiros_media.dll

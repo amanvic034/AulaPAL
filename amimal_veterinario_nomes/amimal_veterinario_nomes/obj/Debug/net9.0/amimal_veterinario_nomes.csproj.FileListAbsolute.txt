@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\bin\Debug\net9.0\amimal_veterinario_nomes.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\bin\Debug\net9.0\amimal_veterinario_nomes.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\bin\Debug\net9.0\amimal_veterinario_nomes.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\bin\Debug\net9.0\amimal_veterinario_nomes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\bin\Debug\net9.0\amimal_veterinario_nomes.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\refint\amimal_veterinario_nomes.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\amimal_veterinario_nomes.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\amimal_veterinario_nomes\amimal_veterinario_nomes\obj\Debug\net9.0\ref\amimal_veterinario_nomes.dll

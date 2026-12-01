@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\bin\Debug\net8.0\exemplo_vetor_2.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\bin\Debug\net8.0\exemplo_vetor_2.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\bin\Debug\net8.0\exemplo_vetor_2.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\bin\Debug\net8.0\exemplo_vetor_2.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\bin\Debug\net8.0\exemplo_vetor_2.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\refint\exemplo_vetor_2.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\exemplo_vetor_2.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\exemplo_vetor_2\exemplo_vetor_2\obj\Debug\net8.0\ref\exemplo_vetor_2.dll

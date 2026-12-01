@@ -1,0 +1,15 @@
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\bin\Debug\net9.0\nome_raca_animal.exe
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\bin\Debug\net9.0\nome_raca_animal.deps.json
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\bin\Debug\net9.0\nome_raca_animal.runtimeconfig.json
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\bin\Debug\net9.0\nome_raca_animal.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\bin\Debug\net9.0\nome_raca_animal.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.AssemblyInfoInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.AssemblyInfo.cs
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.csproj.CoreCompileInputs.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.sourcelink.json
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\refint\nome_raca_animal.dll
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.pdb
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\nome_raca_animal.genruntimeconfig.cache
+C:\Users\Amanda.silva\Desktop\Luizinho\nome_raca_animal\nome_raca_animal\obj\Debug\net9.0\ref\nome_raca_animal.dll
